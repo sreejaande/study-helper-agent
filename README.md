@@ -4,6 +4,7 @@ A Python AI agent that reads my study notes (text and PDF) and answers questions
 Tools: read_file, list_files, read_pdf
 Built with: Python, Gemini API
 Model tested: gemini-3.8-flash
+-test: 5 of 5 questions from my own notes answered correctly(small test)
 
 ## How to run:
 1. pip install google-genai python-dotenv pypdf
